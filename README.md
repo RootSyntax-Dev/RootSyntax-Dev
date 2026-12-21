@@ -87,7 +87,7 @@ I follow a **logic-first, learning-by-doing** approach—breaking complex proble
 | **GitPulse** | Interactive GitHub profile & repository architecture visualizer | HTML, CSS, JavaScript, GitHub API |
 | **Vinay.World** | Personal web platform & timeline archive with role-based Admin Studio | JavaScript, Firebase, Firestore, Cloudinary |
 | **ProxiFind** | Proximity service finder for nearby essential places & distances | Python, Flask, Leaflet, OpenStreetMap API |
-| **Student Management System** | Role-based (Admin/Teacher) portal with date-wise attendance & branch management | Python, Web Stack, SQL |
+| **CampusCore-Academic hub** | Role-based (Admin/Teacher) portal with date-wise attendance & branch management | Python, Web Stack, SQL |
 | **Beatify & JarvisX** | Offline browser music player & Python desktop voice assistant | Python, HTML, CSS, JavaScript |
 
 <div align="center">
