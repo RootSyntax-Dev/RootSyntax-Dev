@@ -88,7 +88,7 @@ I follow a **logic-first, learning-by-doing** approach—breaking complex proble
 | **Vinay.World** | Personal web platform & timeline archive with role-based Admin Studio | JavaScript, Firebase, Firestore, Cloudinary |
 | **ProxiFind** | Proximity service finder for nearby essential places & distances | Python, Flask, Leaflet, OpenStreetMap API |
 | **CampusCore-Academic hub** | Role-based (Admin/Teacher) portal with date-wise attendance & branch management | Python, Web Stack, SQL |
-| **Beatify & JarvisX** | Offline browser music player & Python desktop voice assistant | Python, HTML, CSS, JavaScript |
+| **Beatify** | Online music player & saved like music and Playlists | Python, HTML, CSS, JavaScript |
 
 <div align="center">
 
