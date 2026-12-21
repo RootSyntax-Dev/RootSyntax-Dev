@@ -1,21 +1,24 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:312E81,75:6D28D9,100:06B6D4&height=230&section=header&text=VINAY%20SHAH&fontSize=60&fontColor=FFFFFF&fontAlignY=36&desc=SOFTWARE%20DEVELOPER%20%7C%20PYTHON%20FULL%20STACK&descAlignY=58&descSize=14&animation=fadeIn" alt="Vinay Shah developer banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:312E81,75:6D28D9,100:06B6D4&height=230&section=header&text=VINAY%20KUMAR%20SHAH&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=SOFTWARE%20DEVELOPER%20%7C%20PYTHON%20FULL%20STACK%20%26%20GEN%20AI&descAlignY=58&descSize=14&animation=fadeIn" alt="Vinay Kumar Shah developer banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=600&lines=Building+Ideas+Into+Applications;Python+%7C+Django+%7C+JavaScript;Learning+Today.+Building+Tomorrow." alt="Developer typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&lines=Building+Practical+Full-Stack+%26+AI+Applications;Python+%7C+Flask+%7C+Django+%7C+JavaScript+%7C+SQL;Logic+First.+Clean+UI.+Always+Building." alt="Developer typing animation"/>
 
 <br/><br/>
 
-<a href="https://github.com/RootSyntax-Dev">
-<img src="https://img.shields.io/badge/GITHUB-ROOTSYNTAX--DEV-111827?style=for-the-badge&logo=github&logoColor=67E8F9" alt="GitHub profile"/>
+<a href="https://rootsyntax-dev.github.io/Portfolio/">
+<img src="https://img.shields.io/badge/PORTFOLIO-LIVE-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Portfolio"/>
 </a>
 <a href="https://github.com/RootSyntax-Dev?tab=repositories">
 <img src="https://img.shields.io/badge/PROJECTS-EXPLORE-4C1D95?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore projects"/>
 </a>
+<a href="https://www.linkedin.com/in/vinay-py-dev">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn"/>
+</a>
 
 <br/><br/>
 
-**COMPUTER SCIENCE ENGINEERING · LNCT BHOPAL**
+**B.TECH IN COMPUTER SCIENCE ENGINEERING (CSE – AIML) · LNCT BHOPAL**
 
 </div>
 
@@ -23,15 +26,16 @@
 
 ## `01` // About Me
 
-Hey! I'm **Vinay Shah**, a Computer Science Engineering graduate focused on building practical software applications and growing as a developer.
+Hey! I'm **Vinay Kumar Shah**, a Computer Science Engineering (CSE–AIML) graduate from **LNCT Bhopal** currently based in **Bengaluru**, focused on building practical full-stack web applications, AI-integrated tools, and clean user interfaces.
 
-Currently exploring **Python Full Stack Development**, with a focus on programming logic, Django, frontend development, and databases.
+I follow a **logic-first, learning-by-doing** approach—breaking complex problems into clear workflows before turning them into production-ready code. Currently advancing my full-stack engineering skills through **Python Full Stack with Gen AI** training at **KodNest**.
 
-- 🔭 **Focus:** Python Full Stack Development
-- 🌱 **Learning:** Django, backend development, and SQL
-- 💻 **Frontend:** HTML, CSS, JavaScript, Tailwind CSS
-- 🧠 **Interests:** Problem-solving, application development, and clean UI
-- 🎯 **Goal:** Begin my professional journey as a Software Developer
+- 🔭 **Focus:** Python Full Stack Development & Gen AI Integration
+- 🌱 **Current Stack:** Python, Flask, Django, SQL, and Modern JavaScript
+- 💻 **Frontend & UI:** HTML5, CSS3, JavaScript, Tailwind CSS, Glassmorphism & Minimalist Design
+- ☁️ **Backend & Cloud:** REST APIs, MySQL, Firebase/Firestore, Render
+- 🎥 **Creator:** Sharing Python & programming tutorials on YouTube (**LEARNER-VINAY**)
+- 🎯 **Goal:** Contributing as a Software Engineer / Python Full Stack Developer
 
 ---
 
@@ -41,23 +45,24 @@ Currently exploring **Python Full Stack Development**, with a focus on programmi
 
 **LANGUAGES**
 
-<img src="https://skillicons.dev/icons?i=python,js&theme=dark" alt="Python and JavaScript"/>
+<img src="https://skillicons.dev/icons?i=python,js,java&theme=dark" alt="Python, JavaScript, and Java"/>
 
 **FRONTEND**
 
-<img src="https://skillicons.dev/icons?i=html,css,tailwind&theme=dark" alt="HTML CSS and Tailwind CSS"/>
+<img src="https://skillicons.dev/icons?i=html,css,tailwind&theme=dark" alt="HTML, CSS, and Tailwind CSS"/>
 
 **BACKEND & DATABASE**
 
-<img src="https://skillicons.dev/icons?i=django,mysql,firebase&theme=dark" alt="Django MySQL and Firebase"/>
+<img src="https://skillicons.dev/icons?i=flask,django,mysql,firebase&theme=dark" alt="Flask, Django, MySQL, and Firebase"/>
 
-**DEVELOPER TOOLS**
+**TOOLS & DEPLOYMENT**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git GitHub and VS Code"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" alt="Git, GitHub, VS Code, and Linux"/>
 
 <br/>
 
 <img src="https://img.shields.io/badge/ANTIGRAVITY-AI%20DEVELOPMENT-7C3AED?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity"/>
+<img src="https://img.shields.io/badge/RENDER-CLOUD%20DEPLOY-46E3B7?style=for-the-badge&logo=render&logoColor=000000" alt="Render"/>
 
 </div>
 
@@ -70,24 +75,25 @@ Currently exploring **Python Full Stack Development**, with a focus on programmi
 <a href="https://github.com/RootSyntax-Dev/ProxiFind">
 <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=RootSyntax-Dev&repo=ProxiFind&theme=tokyonight&hide_border=true" alt="ProxiFind project card"/>
 </a>
-<a href="https://github.com/RootSyntax-Dev/Beatify">
-<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=RootSyntax-Dev&repo=Beatify&theme=tokyonight&hide_border=true" alt="Beatify project card"/>
+<a href="https://github.com/RootSyntax-Dev/GitPulse">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=RootSyntax-Dev&repo=GitPulse&theme=tokyonight&hide_border=true" alt="GitPulse project card"/>
 </a>
 
 </div>
 
 | Project | Overview | Technologies |
 |---|---|---|
-| **ProxiFind** | Find nearby essential services and public places by distance | See repository |
-| **Beatify** | Offline music player interface | HTML, CSS, JavaScript |
-| **Jarvis 2.0** | Desktop virtual assistant | Python, Tkinter |
-| **Student Management System** | Student records, search, and filtering | HTML, CSS, JavaScript |
-| **Handwriting Recognition** | Browser-based text recognition | JavaScript, Tesseract.js |
+| **CortexAI** | Glassmorphism AI chat & CSV/document analytics web app deployed on Render | Python, Flask, HTML/CSS, JS |
+| **GitPulse** | Interactive GitHub profile & repository architecture visualizer | HTML, CSS, JavaScript, GitHub API |
+| **Vinay.World** | Personal web platform & timeline archive with role-based Admin Studio | JavaScript, Firebase, Firestore, Cloudinary |
+| **ProxiFind** | Proximity service finder for nearby essential places & distances | Python, Flask, Leaflet, OpenStreetMap API |
+| **Student Management System** | Role-based (Admin/Teacher) portal with date-wise attendance & branch management | Python, Web Stack, SQL |
+| **Beatify & JarvisX** | Offline browser music player & Python desktop voice assistant | Python, HTML, CSS, JavaScript |
 
 <div align="center">
 
 <a href="https://github.com/RootSyntax-Dev?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW_ALL_PROJECTS-06B6D4?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View all projects"/>
+<img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-06B6D4?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View all projects"/>
 </a>
 
 </div>
@@ -110,15 +116,15 @@ Currently exploring **Python Full Stack Development**, with a focus on programmi
 
 ---
 
-## `05` // Certifications
+## `05` // Certifications & Experience
 
 <div align="center">
 
+<img src="https://img.shields.io/badge/SALESFORCE-AgentBlazer_Champion_(Internship)-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="Salesforce Developer Internship"/>
 <img src="https://img.shields.io/badge/AWS-Cloud_Foundations-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS Academy Cloud Foundations"/>
 <img src="https://img.shields.io/badge/CISCO-Networking_Essentials-049FD9?style=flat-square&logo=cisco&logoColor=white" alt="Cisco Networking Essentials"/>
-<img src="https://img.shields.io/badge/SALESFORCE-Developer-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="Salesforce Developer"/>
+<img src="https://img.shields.io/badge/PYTHON-Full_Stack_%26_Gen_AI-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python Full Stack"/>
 <img src="https://img.shields.io/badge/CORE-JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Core Java"/>
-<img src="https://img.shields.io/badge/PYTHON-FUNDAMENTALS-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python Fundamentals"/>
 
 </div>
 
@@ -127,11 +133,11 @@ Currently exploring **Python Full Stack Development**, with a focus on programmi
 ## `06` // Current Mission
 
 ```text
-[01] Strengthen Python & programming logic
-[02] Develop Django backend skills
-[03] Improve SQL & database fundamentals
-[04] Build practical full-stack applications
-[05] Prepare for software development opportunities
+[01] Master Python Full Stack & Gen AI workflows (KodNest)
+[02] Build scalable backends with Flask, Django & SQL
+[03] Ship clean, production-grade full-stack & AI web apps
+[04] Strengthen DSA, problem-solving & system logic
+[05] Land a Software Developer / Full Stack Engineer role
 ```
 
 ---
