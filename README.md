@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:312E81,75:6D28D9,100:06B6D4&height=230&section=header&text=VINAY%20KUMAR%20SHAH&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=SOFTWARE%20DEVELOPER%20%7C%20PYTHON%20FULL%20STACK%20%26%20GEN%20AI&descAlignY=58&descSize=14&animation=fadeIn" alt="Vinay Kumar Shah developer banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,40:312E81,75:6D28D9,100:06B6D4&height=230&section=header&text=VINAY%20KUMAR%20SHAH&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=SOFTWARE%20DEVELOPER%20%7C%20PYTHON%20FULL%20STACK%20%E2%80%A2%20GEN%20AI&descAlignY=58&descSize=14&animation=fadeIn" alt="Vinay Kumar Shah developer banner"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=67E8F9&center=true&vCenter=true&width=650&lines=Building+Practical+Full-Stack+%26+AI+Applications;Python+%7C+Flask+%7C+Django+%7C+JavaScript+%7C+SQL;Logic+First.+Clean+UI.+Always+Building." alt="Developer typing animation"/>
 
