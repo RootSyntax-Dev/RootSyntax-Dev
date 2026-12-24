@@ -208,6 +208,6 @@ Currently focusing on **Python Full Stack Development** and strengthening my fou
 
 <br/>
 
-![Developer footer](https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4C1D95,100:020617&height=120&section=footer)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4C1D95,100:020617&height=120&section=footer" alt="Developer footer"/>
 
 </div>
