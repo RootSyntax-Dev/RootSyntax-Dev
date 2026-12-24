@@ -88,13 +88,57 @@ Currently focusing on **Python Full Stack Development** and strengthening my fou
 
 #### 🚀 More Projects
 
-| Project | Description | Technologies |
-| :--- | :--- | :--- |
-| [**ProxiFind**](https://github.com/RootSyntax-Dev/ProxiFind) | Location-based nearby services finder | Python, Flask, Geopy, Leaflet |
-| [**CortexAI**](https://github.com/RootSyntax-Dev/CortexAI) | Python desktop voice assistant | Python, Tkinter |
-| [**Beatify**](https://github.com/RootSyntax-Dev/Beatify) | Offline music player | HTML, CSS, JavaScript |
-| [**Student Management**](https://github.com/RootSyntax-Dev) | Student record management with CRUD operations | HTML, CSS, JavaScript |
-| [**GitPulse**](https://github.com/RootSyntax-Dev/GitPulse) | GitHub-related development project | See repository |
+| Project | Description | Technologies | Links |
+| :--- | :--- | :--- | :--- |
+| **ProxiFind** | Location-based nearby services finder | Python, Flask, Geopy, Leaflet | [Repo](https://github.com/RootSyntax-Dev/ProxiFind) |
+| **CortexAI** | Python desktop voice assistant | Python, Tkinter | [Repo](https://github.com/RootSyntax-Dev/CortexAI) |
+| **Beatify (Offline)** | Offline local audio & music player | HTML5, CSS3, JavaScript | [Repo](https://github.com/RootSyntax-Dev/Beatify) |
+| **Beatify (Online)** | Ad-free full-stack cloud music streaming web app with byte-range seeking & singer profiles | Python, Flask, JioSaavn/iTunes API, yt-dlp, JS | [Live Demo](https://beatify-bd4m.onrender.com) · [Repo](https://github.com/RootSyntax-Dev/Beatify) |
+| **CampusCore — Academic Hub** | Role-based college & academic management portal (Admin, Teacher & Student views) | HTML5, Modular CSS3, Vanilla ES6+ JS, localStorage | [Live Preview](https://rootsyntax-dev.github.io/CampusCore-academic-hub/) · [Repo](https://github.com/RootSyntax-Dev/CampusCore-academic-hub) |
+| **GitPulse** | GitHub constellation visualizer & weighted recruiter readiness auditor | React, TypeScript, HTML5 Canvas, SVG | [Live Demo](https://gitpulse-1vml.onrender.com) · [Repo](https://github.com/RootSyntax-Dev/GitPulse) |
+
+<br/>
+
+<details>
+<summary><b>📂 Expand Detailed Project Breakdowns (CampusCore, Beatify Online & GitPulse)</b></summary>
+<br/>
+
+#### 🎓 CampusCore — Academic Hub & Role-Based College Portal
+*Responsive, offline-ready college and academic management portal separating institutional operations into dedicated Admin, Teacher, and Student portals.*
+- **Live Preview:** [rootsyntax-dev.github.io/CampusCore-academic-hub](https://rootsyntax-dev.github.io/CampusCore-academic-hub/)
+- **Key Features:**
+  - **Role-Isolated Multi-Portal Architecture:** Dedicated Admin, Teacher, and Student portals scoped by role and college code (`localStorage` persistence).
+  - **Student Directory & Lifecycle:** Full student CRUD drawer with validation, photo uploads, branch presets (CS, EE, ME, CE, EC), live global search, multi-criteria filtering, and table/card toggles.
+  - **Date-Wise Attendance & Corrections:** Daily Present, Late, Absent, and Excused registers, attendance history modals, correction request workflows, and at-risk threshold alerts.
+  - **Tuition Fee Ledger & Receipts:** Tracks Paid, Partial, and Pending fees with printable theme-consistent receipts and student profile summaries.
+  - **Analytics, Notices & Portability:** Real-time CGPA/department metrics, Notices & Circulars board, Audit Log viewer, `.xlsx`/`.csv`/`.json` import & JSON backup/restore, and Light/Dark themes.
+- **Tech Stack:** Semantic HTML5, Modular CSS3 (`variables.css`, `layout.css`, `components.css`, `responsive.css`), Vanilla ES6+ JS (`data.js`, `store.js`, `analytics.js`, `render.js`, `app.js`), Google Fonts.
+
+---
+
+#### 🎵 Beatify — Ad-Free Full-Stack Music Streaming Web App
+*Lightweight, ad-free full-stack music streaming web app resolving full-length studio tracks from cloud audio sources with zero local MP3 storage.*
+- **Live Demo:** [beatify-bd4m.onrender.com](https://beatify-bd4m.onrender.com)
+- **Key Features:**
+  - **Zero-Storage Cloud Streaming:** Resolves 3–5+ minute studio tracks via JioSaavn endpoints with `yt-dlp` and iTunes metadata fallback, enforcing duration bounds (`90s–540s`) and filtering out mashups/covers.
+  - **HTTP Range Proxy & Caching:** Streams through `/api/stream` and `/api/play` with `206 Partial Content` byte-range forwarding, pooled `requests.Session()`, server-side TTL caching, and silent 50% next-track preloading.
+  - **Singer Profiles & Live Autocomplete:** 180ms debounced `/api/suggest` dropdown, singer-first disambiguation banners, clickable artist links, and numbered playlist views.
+  - **Discovery Feed & Responsive Player:** Curated sections across 8 moods/languages (All, Hindi, Punjabi, Bhojpuri, Romantic, Lo-Fi, Workout, Global), floating mini-player, full-screen Now Playing sheet, keyboard shortcuts, and Light/Dark toggle.
+- **Tech Stack:** Python, Flask, Requests, Gunicorn, HTML5 Audio API, CSS3 (Glassmorphism), Vanilla ES6+ JS, JioSaavn & iTunes Search APIs, `yt-dlp`.
+
+---
+
+#### 🌌 GitPulse — GitHub Constellation & Recruiter Readiness Auditor
+*Client-side React + TypeScript analytics dashboard mapping any public GitHub profile into an interactive repository constellation and scoring recruiter readiness.*
+- **Live Demo:** [gitpulse-1vml.onrender.com](https://gitpulse-1vml.onrender.com)
+- **Key Features:**
+  - **Recruiter Readiness Engine (0–100):** Weighted scoring across Documentation Hygiene (30%), Activity & Recency (25%), Tech Stack Diversity (20%), and Community & Impact (25%).
+  - **Developer Archetype Classification:** Auto-detects engineering focus badges (Full-Stack Builder, Frontend Craftsman, AI/Data Explorer, Systems & Cloud Engineer, Open-Source Contributor).
+  - **Interactive Constellation Map:** HTML5 Canvas deep-space starfield + vector SVG explorer clustering nodes by language, scaling by stars/size, with fork toggles, filters, tooltips, and detail drawers.
+  - **Audit Checklist, Profile Comparison & PNG Export:** Strengths vs. High-Impact Fixes with Markdown export, side-by-side profile benchmarking, `2400×1260` LinkedIn PNG scorecard export, and offline sample/PAT support.
+- **Tech Stack:** React, TypeScript, HTML5 Canvas, Vector SVG, GitHub REST API.
+
+</details>
 
 <br/>
 
