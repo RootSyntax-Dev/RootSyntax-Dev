@@ -189,16 +189,25 @@ Currently focusing on **Python Full Stack Development** and strengthening my fou
 [04] Explore AI tools and Gen AI development
 [05] Improve problem-solving and coding skills
 [06] Start my journey as a Software Developer
+```
 
 ---
 
 ### `07 // Let's Connect`
 
+<div align="center">
+
 [![GITHUB](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RootSyntax-Dev)
 [![LINKEDIN](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinay-py-dev)
 [![PORTFOLIO](https://img.shields.io/badge/PORTFOLIO-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://rootsyntax-dev.github.io/Portfolio/)
 
+<br/>
+
 > **ALWAYS_LEARNING.EXE**  
 > *Code with purpose. Build with curiosity. Improve every day.*
 
+<br/>
+
 ![Developer footer](https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4C1D95,100:020617&height=120&section=footer)
+
+</div>
