@@ -92,7 +92,6 @@ Currently focusing on **Python Full Stack Development** and strengthening my fou
 | :--- | :--- | :--- | :--- |
 | **ProxiFind** | Location-based nearby services finder | Python, Flask, Geopy, Leaflet | [Repo](https://github.com/RootSyntax-Dev/ProxiFind) |
 | **CortexAI** | Python desktop voice assistant | Python, Tkinter | [Repo](https://github.com/RootSyntax-Dev/CortexAI) |
-| **Beatify (Offline)** | Offline local audio & music player | HTML5, CSS3, JavaScript | [Repo](https://github.com/RootSyntax-Dev/Beatify) |
 | **Beatify (Online)** | Ad-free full-stack cloud music streaming web app with byte-range seeking & singer profiles | Python, Flask, JioSaavn/iTunes API, yt-dlp, JS | [Live Demo](https://beatify-bd4m.onrender.com) · [Repo](https://github.com/RootSyntax-Dev/Beatify) |
 | **CampusCore — Academic Hub** | Role-based college & academic management portal (Admin, Teacher & Student views) | HTML5, Modular CSS3, Vanilla ES6+ JS, localStorage | [Live Preview](https://rootsyntax-dev.github.io/CampusCore-academic-hub/) · [Repo](https://github.com/RootSyntax-Dev/CampusCore-academic-hub) |
 | **GitPulse** | GitHub constellation visualizer & weighted recruiter readiness auditor | React, TypeScript, HTML5 Canvas, SVG | [Live Demo](https://gitpulse-1vml.onrender.com) · [Repo](https://github.com/RootSyntax-Dev/GitPulse) |
